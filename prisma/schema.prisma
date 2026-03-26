@@ -1,0 +1,15 @@
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite" 
+}
+
+model Target {
+  id        String    @id @default(uuid())
+  ip        String
+  port      Int
+  createdAt DateTime @default(now())
+}
